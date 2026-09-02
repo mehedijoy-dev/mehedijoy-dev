@@ -1,40 +1,95 @@
-# 💫 About Me:
-👋 Hi, I'm **Mohammad Mehedi Hasan**.<br><br>🎓 CSE Student | 💻 Aspiring Web Developer<br><br>I'm passionate about web development and continuously improving my skills by building real-world projects. Currently learning **HTML, CSS, JS, Git, GitHub**, and modern web technologies. My goal is to become a skilled software engineer and create impactful digital solutions.<br>
+<!--- banner --->
+<img src="./banner/github_banner.png" alt="Hello world">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mehedi.hasan.joy90) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-mehedi-hasan-141492377) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:joymehedi890@gmail.com) 
+<br/>
+
+<!--- title --->
+<div id="user-content-toc">
+  <ul align="center">
+    <summary><h1 style="display: inline-block">Hi 👋, I'm Mohammad Mehedi Hasan</h1></summary>
+    <!--- typo --->
+   <a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=600&lines=CSE+Student+at+Southeast+University;Aspiring+Frontend+Developer;JavaScript+%26+React+Learner;Building+Modern+Web+Experiences" alt="Typing SVG" />
+</a>
+  </ul>
+</div>
+
+<br/>
+
+<!--- about --->
+- 🛠️ I’m currently learning **JavaScript, TypeScript, React.js, Tailwind CSS**.
+- 💬 Ask me about **HTML, CSS, JavaScript**.
+- 📫 Feel free to reach me out **[Email](joymehedi890@fmail.com)**
+  
+<br/>
+
+<!--- socials --->
+## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> FOLLOW ME ON SOCIALS:</b>
+
+<div>
+  <p align="left">
+  <a href="https://www.linkedin.com/in/mohammad-mehedi-hasan-141492377/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" />
+  </a>
+
+  <a href="https://www.facebook.com/mehedi.hasan.joy90" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" alt="Facebook" height="30" width="40" />
+  </a>
+
+  <a href="https://discord.com/users/mehedi_joy" target="_blank">
+    <img src="https://skillicons.dev/icons?i=discord" alt="Discord" height="30" width="40" />
+  </a>
+</p>
+</div>
+
+<br/>
+
+<!--- technology --->
+##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK:</b>
+
+### Languages:
+[![Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript,c)](https://github.com/mehedijoy-dev)
+
+### CSS Frameworks & Libraries:
+[![CSS Frameworks & Libraries](https://skillicons.dev/icons?i=tailwind)](https://github.com/mehedijoy-dev)
+
+### JavaScript Frameworks & Libraries:
+[![JavaScript Frameworks & Libraries](https://skillicons.dev/icons?i=react)](https://github.com/mehedijoy-dev)
+
+### Tools & Technologies:
+[![Tools & Technologies](https://skillicons.dev/icons?i=windows,git,github,vscode)](https://github.com/mehedijoy-dev)
+
+<br/>
+
+<!--- statistics --->
+## <img src="https://media1.giphy.com/media/TJP7EH5i1fB2rKeWbf/giphy.webp" width="30"><b> GITHUB STATISTICS & ANALYSIS:</b>
+
+### GitHub Contributions:
+![Snake Grid](https://github.com/mehedijoy-dev/contribution-snake/blob/output/grid.svg)
 
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
+### 📊 GitHub Stats
 
-## 🎓 Education
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mehedijoy-dev&show_icons=true&theme=swift&hide_border=true&include_all_commits=true&count_private=true" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedijoy-dev&layout=compact&theme=swift&hide_border=true&langs_count=8" height="180em" />
+</p>
 
-**B.Sc. in Computer Science & Engineering (CSE)**  
-🏫 Southeast University (SEU)  
-📅 2025 – Present
+### 📈 Repository Stats & Streak
 
-## 📚 Currently Learning
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=mehedijoy-dev&limit=5&theme=swift&combine_all_yearly_contributions=true&hide_border=true" height="180em" />
+  <img src="https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=swift&hide_border=true" height="180em" />
+</p>
 
-- 🌐 HTML5
-- 🎨 CSS3
-- 🔧 Git & GitHub
-- 📱 Responsive Web Design
+### 📅 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehedijoy-dev&theme=github-compact&hide_border=true" width="100%" />
+</p>
+<br/>
 
 
-## 🎯 Goals
 
-- 🚀 Become a Full-Stack Web Developer
-- 💡 Build real-world projects
-- 📖 Learn JavaScript, React & Node.js
-- 🌱 Contribute to Open Source
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mehedijoy-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mehedijoy-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=mehedijoy-dev&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!--- visit count --->
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=mehedijoy-dev&label=Profile%20views&color=0e75b6&style=flat" alt="mehedijoy-dev" /> </p>
