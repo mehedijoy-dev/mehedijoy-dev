@@ -11,15 +11,17 @@
    <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=600&lines=CSE+Student+at+Southeast+University;Aspiring+Frontend+Developer;JavaScript+%26+React+Learner;Building+Modern+Web+Experiences" alt="Typing SVG" />
 </a>
+    <br>
   </ul>
 </div>
 
 <br/>
 
 <!--- about --->
-- 🛠️ I’m currently learning **JavaScript, TypeScript, React.js, Tailwind CSS**.
-- 💬 Ask me about **HTML, CSS, JavaScript**.
-- 📫 Feel free to reach me out **[Email](joymehedi890@fmail.com)**
+- 🚀 Deep diving into **JavaScript** and **TypeScript**.
+- 🛠️ Currently learning and building projects with **React.js** & **Tailwind CSS**.
+- 💬 Ask me about **HTML**, **CSS**, and **JavaScript**.
+- 📫 Feel free to reach out via **[Email](mailto:joymehedi890@gmail.com)**
   
 <br/>
 
@@ -67,14 +69,14 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mehedijoy-dev&show_icons=true&theme=swift&hide_border=true&include_all_commits=true&count_private=true" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedijoy-dev&layout=compact&theme=swift&hide_border=true&langs_count=8" height="180em" />
+  <img src="https://github-stats-extended.vercel.app/api?username=mehedijoy-dev&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="180em" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mehedijoy-dev&layout=compact&theme=dark&hide_border=true&langs_count=8" height="180em" />
 </p>
 
 ### 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=swift&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=dark&hide_border=true" />
 </p>
 
 
@@ -82,7 +84,7 @@
 ### 📅 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehedijoy-dev&theme=github-compact&hide_border=true" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehedijoy-dev&theme=github_dark" width="100%" />
 </p>
 
 
