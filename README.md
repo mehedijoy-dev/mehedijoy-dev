@@ -22,7 +22,6 @@
 - 📫 Feel free to reach me out **[Email](joymehedi890@fmail.com)**
   
 <br/>
-
 <!--- socials --->
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> FOLLOW ME ON SOCIALS:</b>
 
@@ -41,9 +40,7 @@
   </a>
 </p>
 </div>
-
 <br/>
-
 <!--- technology --->
 ##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK:</b>
 
@@ -60,30 +57,25 @@
 [![Tools & Technologies](https://skillicons.dev/icons?i=windows,git,github,vscode)](https://github.com/mehedijoy-dev)
 
 <br/>
-
 <!--- statistics --->
 ## <img src="https://media1.giphy.com/media/TJP7EH5i1fB2rKeWbf/giphy.webp" width="30"><b> GITHUB STATISTICS & ANALYSIS:</b>
 
 ### GitHub Contributions:
 ![Snake Grid](https://github.com/mehedijoy-dev/contribution-snake/blob/output/grid.svg)
 
-
 ### 📊 GitHub Stats
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mehedijoy-dev&show_icons=true&theme=swift&hide_border=true&include_all_commits=true&count_private=true" height="180em" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedijoy-dev&layout=compact&theme=swift&hide_border=true&langs_count=8" height="180em" />
 </p>
 
 ### 📈 Repository Stats & Streak
-
 <p align="center">
   <img src="https://github-contributor-stats.vercel.app/api?username=mehedijoy-dev&limit=5&theme=swift&combine_all_yearly_contributions=true&hide_border=true" height="180em" />
   <img src="https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=swift&hide_border=true" height="180em" />
 </p>
 
 ### 📅 Contribution Activity
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehedijoy-dev&theme=github-compact&hide_border=true" width="100%" />
 </p>
