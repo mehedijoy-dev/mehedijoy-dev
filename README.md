@@ -1,5 +1,6 @@
 <!--- banner --->
-<img width="1983" height="793" alt="ASPIRING FRONTEND DEVELOPER" src="https://github.com/user-attachments/assets/fad0ea9d-1c61-40c6-b48f-6a9cf80eb635" />
+<img width="1200" height="320" alt="ASPIRING FRONTEND DEVELOPER (1200 x 320 px)" src="https://github.com/user-attachments/assets/dab98764-a368-42ed-a4b6-9eec350e8d44" />
+
 
 <br/>
 
