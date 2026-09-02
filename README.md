@@ -1,5 +1,5 @@
 <!--- banner --->
-<img src="./banner/github_banner.png" alt="Hello world">
+<img width="1983" height="793" alt="ASPIRING FRONTEND DEVELOPER" src="https://github.com/user-attachments/assets/fad0ea9d-1c61-40c6-b48f-6a9cf80eb635" />
 
 <br/>
 
