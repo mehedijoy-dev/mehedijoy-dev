@@ -63,8 +63,6 @@
 <!--- statistics --->
 ## <img src="https://media1.giphy.com/media/TJP7EH5i1fB2rKeWbf/giphy.webp" width="30"><b> GITHUB STATISTICS & ANALYSIS:</b>
 
-### GitHub Contributions:
-![Snake Grid](https://github.com/mehedijoy-dev/contribution-snake/blob/output/grid.svg)
 
 ### 📊 GitHub Stats
 
@@ -73,12 +71,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedijoy-dev&layout=compact&theme=swift&hide_border=true&langs_count=8" height="180em" />
 </p>
 
-### 📈 Repository Stats & Streak
 
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=mehedijoy-dev&limit=5&theme=swift&combine_all_yearly_contributions=true&hide_border=true" height="180em" />
-  <img src="https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=swift&hide_border=true" height="180em" />
-</p>
 
 ### 📅 Contribution Activity
 
