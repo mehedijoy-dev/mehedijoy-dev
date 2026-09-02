@@ -71,6 +71,12 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehedijoy-dev&layout=compact&theme=swift&hide_border=true&langs_count=8" height="180em" />
 </p>
 
+### 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mehedijoy-dev&theme=swift&hide_border=true" />
+</p>
+
 
 
 ### 📅 Contribution Activity
@@ -78,8 +84,6 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehedijoy-dev&theme=github-compact&hide_border=true" width="100%" />
 </p>
-<br/>
-
 
 
 <!--- visit count --->
