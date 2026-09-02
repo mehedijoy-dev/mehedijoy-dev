@@ -22,8 +22,7 @@
 - 🚀 Deep diving into **JavaScript** and **TypeScript**.
 - 🛠️ Currently learning and building projects with **React.js** & **Tailwind CSS**.
 - 💬 Ask me about **HTML**, **CSS**, and **JavaScript**.
-- 📫 Feel free to reach out via **[Email](mailto:joymehedi890@gmail.com)**
-  
+- 📫 Feel free to reach out via [**Email**](mailto:joymehedi890@gmail.com)  
 <br/>
 
 <!--- socials --->
