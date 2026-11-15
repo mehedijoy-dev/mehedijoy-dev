@@ -10,7 +10,7 @@
     <summary><h1 style="display: inline-block">Hi 👋, I'm Mohammad Mehedi Hasan</h1></summary>
     <!--- typo --->
    <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=600&lines=CSE+Student+at+Southeast+University;Aspiring+Frontend+Developer;JavaScript+%26+React+Learner;Building+Modern+Web+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=600&lines=CSE+Student+at+Southeast+University;Junior+Frontend+Developer;React+%26+Next.js+Developer;Building+Modern+Web+Experiences" alt="Typing SVG" />
 </a>
     <br>
   </ul>
