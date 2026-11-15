@@ -19,10 +19,20 @@
 <br/>
 
 <!--- about --->
-- 🚀 Deep diving into **JavaScript** and **TypeScript**.
-- 🛠️ Currently learning and building projects with **React.js** & **Tailwind CSS**.
-- 💬 Ask me about **HTML**, **CSS**, and **JavaScript**.
-- 📫 Feel free to reach out via [**Email**](mailto:joymehedi890@gmail.com)  
+- 🚀 Building full-stack web apps with **Next.js**, **TypeScript**, **Express.js** and **MongoDB**.
+- 🛠️ Working with **React.js**, **Tailwind CSS**, **DaisyUI** and authentication using **Better Auth** and **JWT**.
+- 💬 Ask me about **HTML**, **CSS**, **JavaScript**, **React** and **Next.js**.
+- 📫 Feel free to reach out via [**Email**](mailto:joymehedi890@gmail.com)
+<br/>
+
+<!--- projects --->
+## 🚀 <b>PROJECTS:</b>
+
+- **[BookNook](https://booknook-client-gilt.vercel.app)** – full-stack online library where users add, borrow and return books · [Client](https://github.com/mehedijoy-dev/booknook-client) · [Server](https://github.com/mehedijoy-dev/booknook-server)
+- **[BazarDor](https://bazardor-bd-xi.vercel.app)** – Bangla market price website with authentication · [Code](https://github.com/mehedijoy-dev/Bazardor)
+- **[FitLog](https://fitlog-eight-henna.vercel.app/)** – workout library app with daily plans and saved lists · [Code](https://github.com/mehedijoy-dev/Fitlog)
+- **[Portfolio](https://mehedijoy-dev.vercel.app)** – my personal portfolio website
+
 <br/>
 
 <!--- socials --->
@@ -30,7 +40,7 @@
 
 <div>
   <p align="left">
-  <a href="https://www.linkedin.com/in/mohammad-mehedi-hasan-141492377/" target="_blank">
+  <a href="https://www.linkedin.com/in/mehedijoy-dev/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" />
   </a>
 
@@ -38,7 +48,7 @@
     <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" alt="Facebook" height="30" width="40" />
   </a>
 
-  <a href="https://discord.com/users/mehedi_joy" target="_blank">
+  <a href="https://discord.com/users/843429742396178432" target="_blank">
     <img src="https://skillicons.dev/icons?i=discord" alt="Discord" height="30" width="40" />
   </a>
 </p>
@@ -49,16 +59,20 @@
 ##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK:</b>
 
 ### Languages:
-[![Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript,c)](https://github.com/mehedijoy-dev)
+[![Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript,c,cpp,py)](https://github.com/mehedijoy-dev)
 
-### CSS Frameworks & Libraries:
-[![CSS Frameworks & Libraries](https://skillicons.dev/icons?i=tailwind)](https://github.com/mehedijoy-dev)
+### Frontend:
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,framer)](https://github.com/mehedijoy-dev)
 
-### JavaScript Frameworks & Libraries:
-[![JavaScript Frameworks & Libraries](https://skillicons.dev/icons?i=react)](https://github.com/mehedijoy-dev)
+DaisyUI · Responsive Design
+
+### Backend & Database:
+[![Backend & Database](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://github.com/mehedijoy-dev)
+
+Mongoose · Better Auth · JWT · REST APIs
 
 ### Tools & Technologies:
-[![Tools & Technologies](https://skillicons.dev/icons?i=windows,git,github,vscode)](https://github.com/mehedijoy-dev)
+[![Tools & Technologies](https://skillicons.dev/icons?i=windows,git,github,vscode,figma,vercel)](https://github.com/mehedijoy-dev)
 
 <br/>
 
