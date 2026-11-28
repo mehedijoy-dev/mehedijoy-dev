@@ -27,7 +27,8 @@
 
 <!--- projects --->
 ## 🚀 <b>PROJECTS:</b>
-
+- **[WedPlan](https://wedplan-client-kappa.vercel.app)** – A full-stack wedding service marketplace where customers book vendors, vendors manage packages, and admins moderate the
+platform · [Client](https://github.com/mehedijoy-dev/wedplan-client) · [Server](https://github.com/mehedijoy-dev/wedplan-server)
 - **[BookNook](https://booknook-client-gilt.vercel.app)** – full-stack online library where users add, borrow and return books · [Client](https://github.com/mehedijoy-dev/booknook-client) · [Server](https://github.com/mehedijoy-dev/booknook-server)
 - **[BazarDor](https://bazardor-bd-xi.vercel.app)** – Bangla market price website with authentication · [Code](https://github.com/mehedijoy-dev/Bazardor)
 - **[FitLog](https://fitlog-eight-henna.vercel.app/)** – workout library app with daily plans and saved lists · [Code](https://github.com/mehedijoy-dev/Fitlog)
