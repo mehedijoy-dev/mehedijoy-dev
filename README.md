@@ -56,7 +56,6 @@ platform · [Client](https://github.com/mehedijoy-dev/wedplan-client) · [Server
 </div>
 <br/>
 
-<!--- technology --->
 ##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK:</b>
 
 ### Languages:
@@ -65,18 +64,17 @@ platform · [Client](https://github.com/mehedijoy-dev/wedplan-client) · [Server
 ### Frontend:
 [![Frontend](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,framer)](https://github.com/mehedijoy-dev)
 
-DaisyUI · Responsive Design
+ShadCN UI · DaisyUI · Responsive Design
 
 ### Backend & Database:
-[![Backend & Database](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://github.com/mehedijoy-dev)
+[![Backend & Database](https://skillicons.dev/icons?i=nodejs,mongodb)](https://github.com/mehedijoy-dev)
 
-Mongoose · Better Auth · JWT · REST APIs
+Mongoose · Better Auth · JWT · Stripe API · REST APIs
 
 ### Tools & Technologies:
 [![Tools & Technologies](https://skillicons.dev/icons?i=windows,git,github,vscode,figma,vercel)](https://github.com/mehedijoy-dev)
 
-<br/>
-
+ImgBB API
 <!--- statistics --->
 ## <img src="https://media1.giphy.com/media/TJP7EH5i1fB2rKeWbf/giphy.webp" width="30"><b> GITHUB STATISTICS & ANALYSIS:</b>
 
