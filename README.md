@@ -55,7 +55,9 @@ platform · [Client](https://github.com/mehedijoy-dev/wedplan-client) · [Server
 </p>
 </div>
 <br/>
-<h2><img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="32" align="center" /> TECHNOLOGY STACK:</h2>
+
+
+<h2><img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="32" align="absmiddle" /> TECHNOLOGY STACK:</h2>
 
 ### Languages:
 <p align="left">
@@ -67,7 +69,7 @@ platform · [Client](https://github.com/mehedijoy-dev/wedplan-client) · [Server
 ### Frontend:
 <p align="left">
   <a href="https://github.com/mehedijoy-dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,framer" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />
   </a>
 </p>
 
